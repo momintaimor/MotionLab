@@ -7,7 +7,7 @@
 
 ## Start here
 
-1. Open [Open MotionLab.html](Open%20MotionLab.html) in Edge, Chrome, or another browser with H.264 video support. No Python, camera permission, server, or internet is needed.
+1. Download [Open MotionLab.html](Open%20MotionLab.html) using GitHub’s download button (or download the repository ZIP), then open the local file in Edge, Chrome, or another browser with H.264 video support. No Python, camera permission, server, or internet is needed.
 2. Play the clip, switch between **Tracked** and **Raw footage**, and jump to an occlusion.
 3. Read the position-error chart or download the actual observations as CSV.
 
